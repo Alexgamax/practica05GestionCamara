@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="70dp"
+        android:padding="16dp">
+        <EditText
+            android:id="@+id/etBuscar"
+            android:hint="Ingrese el codigo del producto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionNext"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#AAAAAA"
+            android:background="@drawable/edittext_rounded"
+            android:layout_marginBottom="16dp"
+            android:padding="16dp"
+            android:inputType="text"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBusquedaEscaner"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Escanear"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#8B0000"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@null"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBuscar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Buscar"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#8B0000"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@null"/>
+
+    </LinearLayout>
+
+</LinearLayout>
